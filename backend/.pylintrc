@@ -1,0 +1,12 @@
+[MASTER]
+# Project linting conventions.
+#
+# The disabled checks below are stylistic heuristics that add noise without
+# improving runtime safety:
+#   - missing-*-docstring: the codebase documents public APIs where it matters
+#     (services, providers, helpers) but does not mandate a docstring for every
+#     method and schema field.
+#   - too-few-public-methods: small ORM/data classes and service wrappers are
+#     intentionally thin.
+# All error (E*) and warning (W*) checks remain fully enforced.
+disable=missing-module-docstring,missing-class-docstring,missing-function-docstring,too-few-public-methods

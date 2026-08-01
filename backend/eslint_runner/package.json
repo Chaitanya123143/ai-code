@@ -1,0 +1,10 @@
+{
+  "name": "eslint-runner",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@eslint/js": "^9.20.0",
+    "eslint": "^9.20.0"
+  }
+}

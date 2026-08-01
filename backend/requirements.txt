@@ -1,0 +1,12 @@
+alembic==1.18.5
+fastapi==0.140.13
+google-genai==2.16.0
+groq==1.6.0
+psycopg2-binary==2.9.12
+pydantic==2.13.4
+pydantic-settings==2.14.2
+PyYAML==6.0.3
+python-dotenv==1.2.2
+SQLAlchemy==2.0.51
+uvicorn==0.52.0
+pylint==4.0.6
